@@ -1,0 +1,52 @@
+body{
+margin: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+    background-image:linear-gradient(to right,#a7ebf2,#54acbf,#26658c,#023859,#011c40);
+height: 100vh;
+font-family: "Comic Sans MS","Lucida Handwriting","Apple Chancery","Snell Roundhand";
+
+}
+.container{
+    text-align: center;
+}
+.number-box{
+    background: white;
+    padding: 20px 40px;
+    border-radius: 10px;
+    font-size: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,2);
+}
+input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  width: 150px;
+  text-align: center;
+}
+
+button {
+  padding: 10px 25px;
+  font-size: 16px;
+  border-radius: 25px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: white;
+  color: #333;
+}
+
+.result {
+  margin-top: 15px;
+  font-size: 18px;
+  color: white;
+}

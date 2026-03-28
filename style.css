@@ -1,0 +1,40 @@
+*{
+    color: white;
+}
+body{
+    background-image:linear-gradient(#02060e,#0356c5);
+height: 100vh;
+}
+#h1{
+    display: flex;
+justify-content: center;
+align-items: center;
+    font-size: 200px;
+    margin-bottom:0px ;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+margin-top:1px;
+}
+button{
+    background:transparent;
+    color:whitesmoke;
+width: 250px;
+height: 50px;
+border-radius: 10px;
+border-color:  #0ff;
+cursor: pointer;
+font-size: 30px;
+transition: 0.3s ease-in-out;
+
+font-family: "Brush Script MT","Comic Sans MS","Lucida Handwriting","Apple Chancery","Snell Roundhand";
+}
+button:hover{
+    background:  #0ff;
+    color: #000;
+    box-shadow: 0 0 15px  #0ff,
+    0 0 60px  #0ff, 0 0 120px  #0ff;
+}
